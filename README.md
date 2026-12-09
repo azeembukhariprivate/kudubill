@@ -50,4 +50,4 @@ npm run test:browser   # the real app in Chromium; screenshots in screenshots/
 ```
 
 Part of the [KUDU family](https://azeembukhariprivate.github.io/kudu/) of free, open-source apps by Azeem Bukhari.
-Made by Azeem, with Claude and ♥. MIT licence.
+Made by Azeem, with Claude and ♥. MIT licence. The names and logos aren't part of the licence: a changed copy needs a name and logo of its own. See [TRADEMARKS.md](TRADEMARKS.md).
